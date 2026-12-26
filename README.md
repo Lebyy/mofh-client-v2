@@ -54,7 +54,7 @@ const mofh = require('./index.js');
 
 ## 📝 Notes
 
-- The client sends requests to `https://panel.myownfreehost.net:2087/xml-api/` with `axios` and parses XML responses with `xml2js`.
+- The client sends requests to MOFH endpoint such as `https://panel.myownfreehost.net:2087/xml-api/getuserdomains.php` with `axios` and parses XML responses with `xml2js`.
 - `index.js` sets `rejectUnauthorized: false` on the HTTPS agent, which disables TLS certificate verification.
 - `package.json` declares the MIT license; this repository has no separate `LICENSE` file. Its `repository` field points to an upstream GitHub path, while this checkout lives at [Lebyy/mofh-client-v2](https://github.com/Lebyy/mofh-client-v2).
 
